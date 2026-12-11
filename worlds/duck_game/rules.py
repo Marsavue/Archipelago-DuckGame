@@ -58,7 +58,7 @@ def set_completion_condition(world: DuckGameWorld) -> None:
     world.set_completion_rule(MyAtLeast(int(world.options.medal_count_goal),*goal_rules))
 
 
-class MyAtLeast(NestedRule["DuckGameWorld"], game="DuckGame"):
+class MyAtLeast(NestedRule["DuckGameWorld"], game="Duck Game"):
     count: int
 
     def __init__(

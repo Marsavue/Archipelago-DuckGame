@@ -17,7 +17,7 @@ for l in range(len(level_list_keys)):
         loc +=1
 
 class DuckGameLocation(Location):
-    game = "DuckGame"
+    game = "Duck Game"
 
 def get_location_names_with_ids(location_names: list[str]) -> dict[str, int | None]:
     return {location_name: LOCATION_NAME_TO_ID[location_name] for location_name in location_names}

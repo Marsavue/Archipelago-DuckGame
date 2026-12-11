@@ -27,7 +27,7 @@ for filler_item in data.FILLER_LIST.keys():
     count += 1
 
 class DuckGameItem(Item):
-    game = "DuckGame"
+    game = "Duck Game"
 
 def get_random_filler_item_name(world: DuckGameWorld) -> str:
     if world.random.randint(0,99) < world.options.trap_percent:

@@ -6,7 +6,9 @@ from . import options as duckgame_options
 
 class DuckGameWorld(World):
     """
-    DUCK GAME IS A GOOD GAME
+    Enter the futuristic year of 1984, an age where ducks run wild in a frantic battle for glory.
+    
+    This is DUCK GAME. Don't blink.
     """
     game = "Duck Game"
     web = web_world.DuckGameWebWorld()
